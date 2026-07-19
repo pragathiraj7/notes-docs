@@ -1,0 +1,7 @@
+site_name: Pragathi Notes
+theme:
+  name: material
+nav:
+  - Home: index.md
+  - C: c.md
+  - Web: web.md
